@@ -1,5 +1,7 @@
 # ☕ Starbucks Beverage Analysis | Power BI Dashboard
 
+![Starbucks Beverage Analysis Cover](Images/00_Starbucks_Cover_Image.png)
+
 An interactive Power BI dashboard designed to analyze Starbucks beverage data, focusing on nutritional information, caffeine content, calories, sugar levels, beverage categories, and product trends.
 
 ## 📊 Project Overview
@@ -59,7 +61,15 @@ The dashboard includes:
 
 ## 📷 Dashboard Preview
 
-Dashboard preview will be added here.
+![Starbucks Power BI Dashboard](Images/01_Starbucks_Dashboard_PowerBI.png)
+
+## 📊 Analysis Highlights
+
+![Starbucks Charts Analysis](Images/02_Starbucks_Charts_Analysis.png)
+
+## 🛠️ Tools & Skills
+
+![Starbucks Power BI Tools and Skills](Images/03_Starbucks_Tools_Skills.png)
 
 ## 🚀 Skills Demonstrated
 
